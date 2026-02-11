@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+pytest-cache-files-*/
+tests/.tmp/
+*.pyc
+data/quran.db
+data/quran_seed.json
+data/indexes/
+*.log

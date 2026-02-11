@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Qur'an-Only Grounded Q&amp;A</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="hero">
+        <h1>Qur'an-Only Grounded Q&amp;A</h1>
+        <p>
+          Ask a religious question and get a response grounded only in cited Qur'an verses
+          (Arabic + English). If grounding is weak, the system refuses.
+        </p>
+      </header>
+
+      <section class="card">
+        <label for="question">Question</label>
+        <textarea
+          id="question"
+          placeholder="Example: What does the Qur'an say about fasting?"
+          rows="4"
+        ></textarea>
+        <div class="options">
+          <label for="modeSelect">Mode</label>
+          <select id="modeSelect">
+            <option value="strict" selected>Strict</option>
+            <option value="lenient">Lenient</option>
+          </select>
+          <label class="inline" for="debugToggle">
+            <input id="debugToggle" type="checkbox" />
+            Developer debug
+          </label>
+        </div>
+        <div class="actions">
+          <button id="askButton">Ask</button>
+          <span id="status"></span>
+        </div>
+      </section>
+
+      <section id="result" class="card hidden">
+        <h2>Answer</h2>
+        <p id="answerText"></p>
+        <p id="refusalText" class="refusal"></p>
+        <p id="disclaimerText" class="disclaimer"></p>
+      </section>
+
+      <section id="citationsSection" class="card hidden">
+        <h2>Citations</h2>
+        <div id="citationsList"></div>
+      </section>
+
+      <section id="debugSection" class="card hidden">
+        <h2>Debug Trace</h2>
+        <pre id="debugText"></pre>
+      </section>
+    </main>
+    <script src="/static/app.js"></script>
+  </body>
+</html>

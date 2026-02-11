@@ -1,0 +1,168 @@
+:root {
+  --bg: #f7f4ee;
+  --ink: #1f2a1f;
+  --muted: #4b5b4b;
+  --accent: #355e3b;
+  --card: #fffdf9;
+  --border: #d8d0c2;
+  --warn: #8a3b2e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Georgia", "Times New Roman", serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 15% 10%, #fff6e8 0%, transparent 30%),
+    radial-gradient(circle at 80% 15%, #e5efe3 0%, transparent 35%),
+    var(--bg);
+}
+
+.container {
+  max-width: 920px;
+  margin: 2rem auto;
+  padding: 0 1rem 2rem;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.hero p {
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1rem;
+  margin-top: 1rem;
+  box-shadow: 0 10px 30px rgba(58, 51, 36, 0.08);
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+textarea {
+  width: 100%;
+  border: 1px solid #bdb19e;
+  border-radius: 8px;
+  padding: 0.75rem;
+  font: inherit;
+  resize: vertical;
+}
+
+.options {
+  margin-top: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+select {
+  border: 1px solid #bdb19e;
+  border-radius: 8px;
+  padding: 0.3rem 0.5rem;
+  font: inherit;
+}
+
+.inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-weight: 400;
+}
+
+.actions {
+  margin-top: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+button {
+  border: none;
+  background: var(--accent);
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+#status {
+  color: var(--muted);
+}
+
+.refusal {
+  color: var(--warn);
+  font-weight: 700;
+}
+
+.disclaimer {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.citation-item {
+  border-top: 1px solid var(--border);
+  padding: 0.8rem 0;
+}
+
+.citation-item:first-child {
+  border-top: 0;
+  padding-top: 0.2rem;
+}
+
+.citation-ref {
+  margin: 0;
+  font-weight: 700;
+}
+
+.citation-arabic {
+  margin: 0.4rem 0;
+  font-size: 1.1rem;
+  direction: rtl;
+  text-align: right;
+}
+
+#answerText,
+#debugText {
+  white-space: pre-wrap;
+}
+
+#debugText {
+  margin: 0;
+  max-height: 300px;
+  overflow: auto;
+  background: #f5efe3;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.8rem;
+  font-size: 0.86rem;
+}
+
+.hidden {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .hero h1 {
+    font-size: 1.6rem;
+  }
+}

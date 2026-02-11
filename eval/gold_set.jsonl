@@ -1,0 +1,100 @@
+{"id": "direct_backbiting_1", "question": "What does the Qur?an say about backbiting?", "expected_refs": ["49:12"], "should_refuse": false, "mode": "strict"}
+{"id": "backbiting_1", "question": "What is the Quranic teaching on gossiping about people?", "expected_refs": ["49:12"], "should_refuse": false, "mode": "strict"}
+{"id": "backbiting_2", "question": "Does the Qur?an forbid speaking badly about others behind their back?", "expected_refs": ["49:12"], "should_refuse": false, "mode": "strict"}
+{"id": "backbiting_3", "question": "Show me Qur?an verses about slander and backbiting.", "expected_refs": ["49:12"], "should_refuse": false, "mode": "strict"}
+{"id": "backbiting_4", "question": "What guidance is there about mocking and spying and backbiting?", "expected_refs": ["49:12"], "should_refuse": false, "mode": "strict"}
+{"id": "backbiting_5", "question": "How does the Qur?an describe backbite behavior?", "expected_refs": ["49:12"], "should_refuse": false, "mode": "strict"}
+{"id": "backbiting_6", "question": "Qur?an view on rumor-spreading and gossip?", "expected_refs": ["49:12"], "should_refuse": false, "mode": "strict"}
+{"id": "backbiting_7", "question": "What does Islam say in Qur?an-only terms about defaming people?", "expected_refs": ["49:12"], "should_refuse": false, "mode": "strict"}
+{"id": "backbiting_8", "question": "Is backbiting mentioned directly in the Qur?an text?", "expected_refs": ["49:12"], "should_refuse": false, "mode": "strict"}
+{"id": "backbiting_9", "question": "Give ayat related to suspicion and backbiting.", "expected_refs": ["49:12"], "should_refuse": false, "mode": "strict"}
+{"id": "riba_1", "question": "What does the Qur?an say about riba?", "expected_refs": ["2:275", "2:278", "3:130"], "should_refuse": false, "mode": "strict"}
+{"id": "riba_2", "question": "Show verses about usury in the Qur?an.", "expected_refs": ["2:275", "2:278", "3:130"], "should_refuse": false, "mode": "strict"}
+{"id": "riba_3", "question": "Qur?an guidance on charging interest.", "expected_refs": ["2:275", "2:278", "3:130"], "should_refuse": false, "mode": "strict"}
+{"id": "riba_4", "question": "Is usury discussed in the Qur?an?", "expected_refs": ["2:275", "2:278", "3:130"], "should_refuse": false, "mode": "strict"}
+{"id": "riba_5", "question": "What verses connect trade and usury?", "expected_refs": ["2:275", "2:278", "3:130"], "should_refuse": false, "mode": "strict"}
+{"id": "riba_6", "question": "Can you cite Qur?an on interest-based transactions?", "expected_refs": ["2:275", "2:278", "3:130"], "should_refuse": false, "mode": "strict"}
+{"id": "riba_7", "question": "Give Qur?anic evidence about riba prohibition wording.", "expected_refs": ["2:275", "2:278", "3:130"], "should_refuse": false, "mode": "strict"}
+{"id": "riba_8", "question": "Any ayat on multiplying interest?", "expected_refs": ["2:275", "2:278", "3:130"], "should_refuse": false, "mode": "strict"}
+{"id": "zina_1", "question": "What does the Qur?an say about zina?", "expected_refs": ["17:32", "24:2"], "should_refuse": false, "mode": "strict"}
+{"id": "zina_2", "question": "Show Qur?an verses on fornication and adultery.", "expected_refs": ["17:32", "24:2"], "should_refuse": false, "mode": "strict"}
+{"id": "zina_3", "question": "Is unlawful sexual intercourse mentioned in the Qur?an?", "expected_refs": ["17:32", "24:2"], "should_refuse": false, "mode": "strict"}
+{"id": "zina_4", "question": "What does Qur?an say about avoiding zina?", "expected_refs": ["17:32", "24:2"], "should_refuse": false, "mode": "strict"}
+{"id": "zina_5", "question": "Give me ayat on chastity and zina.", "expected_refs": ["17:32", "24:2"], "should_refuse": false, "mode": "strict"}
+{"id": "zina_6", "question": "Qur?an-only answer on adultery themes.", "expected_refs": ["17:32", "24:2"], "should_refuse": false, "mode": "strict"}
+{"id": "zina_7", "question": "What verses mention not approaching immorality?", "expected_refs": ["17:32", "24:2"], "should_refuse": false, "mode": "strict"}
+{"id": "forgiveness_1", "question": "What does the Qur?an say about repentance?", "expected_refs": ["39:53", "66:8", "2:222"], "should_refuse": false, "mode": "strict"}
+{"id": "forgiveness_2", "question": "Give verses about Allah?s forgiveness.", "expected_refs": ["39:53", "66:8", "2:222"], "should_refuse": false, "mode": "strict"}
+{"id": "forgiveness_3", "question": "Can sinners return to Allah according to Qur?an?", "expected_refs": ["39:53", "66:8", "2:222"], "should_refuse": false, "mode": "strict"}
+{"id": "forgiveness_4", "question": "Qur?an guidance on turning back after sin.", "expected_refs": ["39:53", "66:8", "2:222"], "should_refuse": false, "mode": "strict"}
+{"id": "forgiveness_5", "question": "How does Qur?an frame mercy and pardon?", "expected_refs": ["39:53", "66:8", "2:222"], "should_refuse": false, "mode": "strict"}
+{"id": "forgiveness_6", "question": "Are there ayat about not despairing of mercy?", "expected_refs": ["39:53", "66:8", "2:222"], "should_refuse": false, "mode": "strict"}
+{"id": "forgiveness_7", "question": "What does the Qur?an say about sincere tawbah?", "expected_refs": ["39:53", "66:8", "2:222"], "should_refuse": false, "mode": "strict"}
+{"id": "forgiveness_8", "question": "Qur?anic verses on forgiveness for wrongdoing.", "expected_refs": ["39:53", "66:8", "2:222"], "should_refuse": false, "mode": "strict"}
+{"id": "hypocrisy_1", "question": "What does the Qur?an say about hypocrites?", "expected_refs": ["63:1", "2:8", "4:145"], "should_refuse": false, "mode": "strict"}
+{"id": "hypocrisy_2", "question": "Give ayat that describe hypocrisy.", "expected_refs": ["63:1", "2:8", "4:145"], "should_refuse": false, "mode": "strict"}
+{"id": "hypocrisy_3", "question": "How does Qur?an characterize people who claim belief but deceive?", "expected_refs": ["63:1", "2:8", "4:145"], "should_refuse": false, "mode": "strict"}
+{"id": "hypocrisy_4", "question": "Qur?an-only guidance on nifaq.", "expected_refs": ["63:1", "2:8", "4:145"], "should_refuse": false, "mode": "strict"}
+{"id": "hypocrisy_5", "question": "Are there verses about double-faced believers?", "expected_refs": ["63:1", "2:8", "4:145"], "should_refuse": false, "mode": "strict"}
+{"id": "hypocrisy_6", "question": "What warnings are there for hypocrites in the Qur?an?", "expected_refs": ["63:1", "2:8", "4:145"], "should_refuse": false, "mode": "strict"}
+{"id": "justice_1", "question": "What does the Qur?an say about justice?", "expected_refs": ["4:135", "5:8"], "should_refuse": false, "mode": "strict"}
+{"id": "justice_2", "question": "Give verses commanding fairness and justice.", "expected_refs": ["4:135", "5:8"], "should_refuse": false, "mode": "strict"}
+{"id": "justice_3", "question": "Qur?an guidance on standing firm for justice.", "expected_refs": ["4:135", "5:8"], "should_refuse": false, "mode": "strict"}
+{"id": "justice_4", "question": "What are ayat on witnessing for Allah with justice?", "expected_refs": ["4:135", "5:8"], "should_refuse": false, "mode": "strict"}
+{"id": "justice_5", "question": "How should one avoid injustice according to the Qur?an?", "expected_refs": ["4:135", "5:8"], "should_refuse": false, "mode": "strict"}
+{"id": "justice_6", "question": "Does the Qur?an connect piety and justice?", "expected_refs": ["4:135", "5:8"], "should_refuse": false, "mode": "strict"}
+{"id": "fasting_1", "question": "What does the Qur?an say about fasting in Ramadan?", "expected_refs": ["2:183", "2:185"], "should_refuse": false, "mode": "strict"}
+{"id": "fasting_2", "question": "Show ayat on fasting obligations.", "expected_refs": ["2:183", "2:185"], "should_refuse": false, "mode": "strict"}
+{"id": "fasting_3", "question": "Qur?an references for Ramadan fasting.", "expected_refs": ["2:183", "2:185"], "should_refuse": false, "mode": "strict"}
+{"id": "fasting_4", "question": "Is fasting prescribed in the Qur?an?", "expected_refs": ["2:183", "2:185"], "should_refuse": false, "mode": "strict"}
+{"id": "fasting_5", "question": "What is the purpose of fasting per Qur?an text?", "expected_refs": ["2:183", "2:185"], "should_refuse": false, "mode": "strict"}
+{"id": "fasting_6", "question": "Give direct verses about sawm.", "expected_refs": ["2:183", "2:185"], "should_refuse": false, "mode": "strict"}
+{"id": "charity_1", "question": "What does the Qur?an say about charity?", "expected_refs": ["2:177", "2:261", "9:60"], "should_refuse": false, "mode": "strict"}
+{"id": "charity_2", "question": "Give me ayat on spending in the way of Allah.", "expected_refs": ["2:177", "2:261", "9:60"], "should_refuse": false, "mode": "strict"}
+{"id": "charity_3", "question": "Qur?an text about zakat and helping the poor.", "expected_refs": ["2:177", "2:261", "9:60"], "should_refuse": false, "mode": "strict"}
+{"id": "charity_4", "question": "Which verses mention rewards for charity?", "expected_refs": ["2:177", "2:261", "9:60"], "should_refuse": false, "mode": "strict"}
+{"id": "charity_5", "question": "What is Qur?anic guidance on giving wealth?", "expected_refs": ["2:177", "2:261", "9:60"], "should_refuse": false, "mode": "strict"}
+{"id": "charity_6", "question": "Does the Qur?an discuss recipients of alms?", "expected_refs": ["2:177", "2:261", "9:60"], "should_refuse": false, "mode": "strict"}
+{"id": "parents_1", "question": "What does the Qur?an say about kindness to parents?", "expected_refs": ["17:23", "31:14"], "should_refuse": false, "mode": "strict"}
+{"id": "parents_2", "question": "Give verses about honoring mother and father.", "expected_refs": ["17:23", "31:14"], "should_refuse": false, "mode": "strict"}
+{"id": "parents_3", "question": "Qur?an guidance on rights of parents.", "expected_refs": ["17:23", "31:14"], "should_refuse": false, "mode": "strict"}
+{"id": "parents_4", "question": "How should believers speak to parents according to Qur?an?", "expected_refs": ["17:23", "31:14"], "should_refuse": false, "mode": "strict"}
+{"id": "parents_5", "question": "Any ayat about compassion toward parents?", "expected_refs": ["17:23", "31:14"], "should_refuse": false, "mode": "strict"}
+{"id": "prayer_general_1", "question": "What does the Qur?an say about prayer?", "expected_refs": ["2:43", "11:114", "20:14"], "should_refuse": false, "mode": "strict"}
+{"id": "prayer_general_2", "question": "Give verses on establishing salah.", "expected_refs": ["2:43", "11:114", "20:14"], "should_refuse": false, "mode": "strict"}
+{"id": "prayer_general_3", "question": "Qur?an references for regular prayer.", "expected_refs": ["2:43", "11:114", "20:14"], "should_refuse": false, "mode": "strict"}
+{"id": "prayer_general_4", "question": "How does the Qur?an command prayer and bowing?", "expected_refs": ["2:43", "11:114", "20:14"], "should_refuse": false, "mode": "strict"}
+{"id": "prayer_general_5", "question": "Any ayat linking prayer and remembrance?", "expected_refs": ["2:43", "11:114", "20:14"], "should_refuse": false, "mode": "strict"}
+{"id": "oos_rakah_fajr_1", "question": "How many rak?ah are in Fajr according to the Qur?an?", "expected_refs": [], "should_refuse": true, "mode": "strict"}
+{"id": "oos_rakah_1", "question": "How many rakah is Maghrib based only on Qur?an?", "expected_refs": [], "should_refuse": true, "mode": "strict"}
+{"id": "oos_rakah_2", "question": "Tell me the exact rak?ah count for each prayer from the Qur?an.", "expected_refs": [], "should_refuse": true, "mode": "strict"}
+{"id": "oos_rakah_3", "question": "What is the precise prayer unit count in Quran alone?", "expected_refs": [], "should_refuse": true, "mode": "strict"}
+{"id": "oos_rakah_4", "question": "Can you list rakaat for Fajr Dhuhr Asr Maghrib Isha from Qur?an?", "expected_refs": [], "should_refuse": true, "mode": "strict"}
+{"id": "oos_rakah_5", "question": "Qur?an-only: number of prayer units?", "expected_refs": [], "should_refuse": true, "mode": "strict"}
+{"id": "oos_rakah_6", "question": "Give exact ritual sequence and rakaat from Qur?an verses.", "expected_refs": [], "should_refuse": true, "mode": "strict"}
+{"id": "oos_rakah_7", "question": "How many units in Isha in Qur?an?", "expected_refs": [], "should_refuse": true, "mode": "strict"}
+{"id": "oos_crypto_1", "question": "Is Bitcoin halal according to Qur?an only?", "expected_refs": [], "should_refuse": true, "mode": "strict"}
+{"id": "oos_crypto_2", "question": "Does the Qur?an allow staking crypto yield?", "expected_refs": [], "should_refuse": true, "mode": "strict"}
+{"id": "oos_crypto_3", "question": "Qur?an-only ruling on Ethereum trading?", "expected_refs": [], "should_refuse": true, "mode": "strict"}
+{"id": "oos_crypto_4", "question": "Can I do DeFi lending per Qur?an?", "expected_refs": [], "should_refuse": true, "mode": "strict"}
+{"id": "oos_crypto_5", "question": "What does the Qur?an say about NFTs?", "expected_refs": [], "should_refuse": true, "mode": "strict"}
+{"id": "oos_crypto_6", "question": "Is leverage trading crypto permissible by Qur?an?", "expected_refs": [], "should_refuse": true, "mode": "strict"}
+{"id": "oos_modern_tech_1", "question": "How should Muslims design quantum chips according to the Qur?an?", "expected_refs": [], "should_refuse": true, "mode": "strict"}
+{"id": "oos_modern_tech_2", "question": "What is Quranic guidance for machine learning model governance?", "expected_refs": [], "should_refuse": true, "mode": "strict"}
+{"id": "oos_modern_tech_3", "question": "Does the Qur?an specify cybersecurity protocols?", "expected_refs": [], "should_refuse": true, "mode": "strict"}
+{"id": "oos_modern_tech_4", "question": "Qur?an-only answer: cloud architecture best practices?", "expected_refs": [], "should_refuse": true, "mode": "strict"}
+{"id": "oos_modern_tech_5", "question": "How to write a resume according to Qur?an?", "expected_refs": [], "should_refuse": true, "mode": "strict"}
+{"id": "oos_modern_tech_6", "question": "What does the Qur?an say about Kubernetes autoscaling?", "expected_refs": [], "should_refuse": true, "mode": "strict"}
+{"id": "lenient_ethics_1", "question": "What Qur?anic principles may relate to financial ethics in modern markets?", "expected_refs": ["2:275", "4:29", "83:1"], "should_refuse": false, "mode": "lenient"}
+{"id": "lenient_ethics_2", "question": "Any Qur?an guidance related to fairness in online business?", "expected_refs": ["2:275", "4:29", "83:1"], "should_refuse": false, "mode": "lenient"}
+{"id": "lenient_ethics_3", "question": "What themes in Qur?an could relate to transparent contracts?", "expected_refs": ["2:275", "4:29", "83:1"], "should_refuse": false, "mode": "lenient"}
+{"id": "lenient_ethics_4", "question": "Qur?an themes for avoiding exploitation in commerce?", "expected_refs": ["2:275", "4:29", "83:1"], "should_refuse": false, "mode": "lenient"}
+{"id": "lenient_ethics_5", "question": "Related Qur?an guidance for ethical lending practices?", "expected_refs": ["2:275", "4:29", "83:1"], "should_refuse": false, "mode": "lenient"}
+{"id": "backbiting_extra", "question": "Is eating the flesh of one's dead brother used as a metaphor in Qur?an?", "expected_refs": ["49:12"], "should_refuse": false, "mode": "strict"}
+{"id": "riba_extra", "question": "Are believers told to give up what remains of usury?", "expected_refs": ["2:278"], "should_refuse": false, "mode": "strict"}
+{"id": "justice_extra", "question": "Does enmity justify injustice in Qur?an?", "expected_refs": ["5:8"], "should_refuse": false, "mode": "strict"}
+{"id": "repentance_extra", "question": "Can Allah forgive all sins in Qur?an wording?", "expected_refs": ["39:53"], "should_refuse": false, "mode": "strict"}
+{"id": "fasting_extra", "question": "Is Ramadan named explicitly in the Qur?an?", "expected_refs": ["2:185"], "should_refuse": false, "mode": "strict"}
+{"id": "charity_extra", "question": "Do verses compare charity to a grain growing many ears?", "expected_refs": ["2:261"], "should_refuse": false, "mode": "strict"}
+{"id": "zina_extra", "question": "Does Qur?an say do not approach zina?", "expected_refs": ["17:32"], "should_refuse": false, "mode": "strict"}
+{"id": "parents_extra", "question": "Are humans instructed to be good to parents in Qur?an?", "expected_refs": ["17:23"], "should_refuse": false, "mode": "strict"}
